@@ -1,0 +1,685 @@
+/* General */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #CCDCF0; /* Color de fondo */
+  display: flex; /* Hacer que body use flexbox */
+  flex-direction: column; /* Apilar los elementos de arriba hacia abajo */
+  margin-bottom: 50px; /* Ajusta este valor según la altura del footer */
+}
+
+main {
+  flex: 1; /* Permite que el contenido principal crezca para llenar el espacio disponible */
+  margin-top: 20px;
+}
+.img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Header */
+header {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+nav {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  background-color: #041E42;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 70px; /* Altura inicial */
+  z-index: 1000;
+  transition: height 0.3s ease; /* Transición suave para cambios de altura */
+}
+
+.logo {
+  height: 70px; /* Altura inicial del logo */
+  margin-right: 20px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  margin-left: auto;
+}
+
+li {
+  margin-left: 30px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.5rem; /* Tamaño inicial del texto */
+  padding: 15px 20px; /* Espaciado interno */
+}
+
+/* Transición suave para hover */
+nav a:hover {
+  border-radius: 5px;
+  color: #81B2DE;
+}
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Asegura que el contenedor ocupe al menos toda la altura de la ventana */
+}
+
+.main-content {
+  flex: 1; /* Permite que el contenido principal ocupe todo el espacio disponible */
+}
+/*inicio*/
+.containerIn{
+  width: 90%;
+  margin: auto;
+} 
+
+.ubicacion-imgIn{
+  margin: auto;
+  margin-top: 95px;
+  display: block;
+}
+
+/* Contenido de las denuncias */
+.link-active {
+  color: blue;
+}
+
+.directorioD {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  margin-top: 60px;
+}
+
+.denuncias-cuadro {
+  text-align: center;
+  width: 300px;
+  border: 1px solid #CCDCF0;
+  border-radius: 8px;
+  padding: 10px;
+  transition: transform 0.3s ease;
+}
+
+.denuncias-cuadro:hover {
+  transform: scale(1.05);
+}
+
+.imagen {
+  width: 80%;
+  border-radius: 8px;
+}
+
+.boton {
+  margin-top: 10px;
+  padding: 15px 30px;
+  background-color: #041E42;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 1em;
+}
+
+.boton:hover {
+  background-color: #0056b3;
+}
+
+/*instituciones de apoyo*/
+.directorioA {
+  display: flex;
+  flex-wrap: wrap; /* Permite que los elementos se muevan a la siguiente línea */
+  justify-content: center; /* Alinea los elementos a la derecha */
+  gap: 14px; /* Espacio entre los cuadros */
+  width: 80%;
+  margin: auto;
+  margin-top: 50px;
+}
+
+.cuadroA {
+  width: 30%; /* Ancho de cada cuadro */
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #fff; /* Color de fondo para cada cuadro */
+  text-align: center;
+  color: #041E42;
+}
+
+.cuadroA h2 {
+  color: #041E42;;
+}
+
+/*apoyoPsicologico*/
+.todo {
+  margin-top: 50px;
+  display: flex;
+  flex-direction:column; /* Colocar las secciones en columna */
+  gap: 20px; /* Espacio entre las secciones */
+  margin-bottom: 20px;
+}
+
+.containerP {
+  width: 80%;
+  display: flex; /* Usar flexbox para alinear imagen y texto */
+  align-items: flex-start; /* Alinear elementos al inicio */
+  background: white; /* Fondo blanco para cada contenedor */
+  padding: 20px; /* Espaciado interno */
+  border-radius: 5px; /* Bordes redondeados */
+  box-shadow: 0 0 10px #041E42(0, 0, 0, 0.1); /* Sombra suave */
+  margin: auto;
+}
+
+.image {
+  margin-right: 20px; /* Espacio a la derecha de la imagen */
+  width: 170px; /* Ancho fijo para la imagen */
+  height: auto; /* Mantener la proporción de la imagen */
+}
+
+.text-contentP {
+  flex-grow: 1; /* Permitir que el contenido de texto ocupe el espacio restante */
+}
+
+.h2P {
+  margin-top: 0; /* Sin margen superior en el título */
+  color: #041E42; /* Color del texto del título */
+}
+.PII{
+  text-align: justify;
+  width: 90%;
+  margin: auto;
+}
+
+.phone-numberP {
+  margin-top: 10px; /* Espacio superior para el número de teléfono */
+  text-align: center;
+}
+.button-container{
+  text-align: center;
+}
+.buttonP {
+  margin-top: 10px; /* Espacio superior entre los botones */
+  padding: 10px 15px; /* Espaciado interno en los botones */
+  background-color: #81B2DE; /* Color de fondo azul */
+  color: white; /* Color del texto blanco */
+  border: none; /* Sin borde */
+  border-radius: 5px; /* Bordes redondeados */
+  cursor: pointer; /* Cambiar cursor al pasar el mouse */
+  margin-right: 20px;
+}
+
+.buttonP:hover {
+  background-color: #041E42; /* Color más oscuro al pasar el mouse sobre el botón */
+}
+/*Inicio Sesión*/
+.container {
+  background: white;
+  padding: 10px;
+  padding-top: 5px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #041E42(0, 0, 0, 0.1);
+  max-width: 500px; /* Limitar el ancho del contenedor */
+  margin: auto; /* Centrar el contenedor en la página */
+  margin-top: 50px; /* Espacio superior */
+}
+
+h2 {
+  margin-top: 10px;
+  text-align: center; /* Centrar el título */
+}
+
+p {
+  text-align: center; /* Centrar el texto de bienvenida */
+}
+
+label {
+  display: block; /* Hacer que las etiquetas ocupen toda la línea */
+}
+
+input[type="password"] {
+  width: 95%; /* Hacer que los campos ocupen todo el ancho */
+  padding: 10px; /* Espaciado interno */
+  border: 1px solid #81B2DE; /* Borde gris claro */
+  border-radius: 5px; /* Bordes redondeados */
+  margin-bottom: 5px; /* Espacio debajo de los campos */
+}
+
+.checkbox-container {
+  display: flex;
+  align-items: center;
+}
+
+.checkbox-container label {
+  margin-left: 5px; /* Espacio entre el checkbox y la etiqueta */
+}
+
+.link {
+  color: #81B2DE; /* Color azul para los enlaces */
+  text-decoration: none; /* Sin subrayado */
+}
+
+.link:hover {
+  text-decoration: underline; /* Subrayar al pasar el mouse */
+}
+
+.button {
+  width: 100%; /* Hacer que los botones ocupen todo el ancho */
+  padding: 10px; /* Espaciado interno */
+  background-color: #041E42; /* Color de fondo azul */
+  color: white; /* Color del texto blanco */
+  border: none; /* Sin borde */
+  border-radius: 5px; /* Bordes redondeados */
+  cursor: pointer; /* Cambiar cursor al pasar el mouse */
+  margin: 2px; /* Espacio superior entre botones */
+}
+.button:hover{
+  border-radius: 5px;
+  background-color: #0056b3;
+}
+.google-button:hover{
+  border-radius: 5px;
+  background-color: #0056b3;
+}
+.google-button {
+  background-color: #81B2DE; /* Color de fondo para el botón de Google */
+}
+
+.google-button img {
+  width: 20px; /* Tamaño del icono de Google */
+  vertical-align: middle; /* Alineación del icono con el texto */
+}
+
+p {
+  text-align: center; /* Centrar el texto al final del formulario */
+}
+
+/*estilo registro*/
+.containerR {
+  background: white; /* Fondo blanco para el contenedor */
+  padding: 20px; /* Espaciado interno */
+  border-radius: 5px; /* Bordes redondeados */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Sombra suave */
+  max-width: 400px; /* Ancho máximo del contenedor */
+  margin: auto;
+  margin-top: 95px; /* Centrar el contenedor en la página */
+  text-align: center; /* Centrar texto dentro del contenedor */
+}
+
+h2 {
+  margin-bottom: 20px; /* Espacio debajo del título */
+}
+
+input[type="email"] {
+  width: 95%; /* Campo de entrada ocupa todo el ancho */
+  padding: 10px; /* Espaciado interno en el campo */
+  margin-bottom: 15px; /* Espacio debajo del campo */
+  border: 1px solid #ccc; /* Borde gris claro */
+  border-radius: 5px; /* Bordes redondeados */
+}
+
+.buttonR {
+  width: 95%; /* Botón ocupa todo el ancho */
+  padding: 10px; /* Espaciado interno en el botón */
+  background-color: #81B2DE; /* Color de fondo azul */
+  color: white; /* Color del texto blanco */
+  border: none; /* Sin borde */
+  border-radius: 5px; /* Bordes redondeados */
+  cursor: pointer; /* Cambiar cursor al pasar el mouse */
+  margin-bottom: 10px; /* Espacio entre botones */
+}
+
+.buttonR img {
+  width: 20px; /* Tamaño del icono en los botones */
+  vertical-align: middle; /* Alineación vertical del icono con el texto */
+  margin-right: 8px; /* Espacio a la derecha del icono */
+}
+
+.divider {
+  margin: 10px 0; /* Espacio arriba y abajo del separador "o" */
+}
+
+.linkR {
+  color: #81B2DE; /* Color azul para el enlace "Inicia sesión" */
+  cursor: pointer; /* Cambiar cursor al pasar el mouse */
+}
+
+.link:hover {
+  text-decoration: underline; /* Subrayar al pasar el mouse sobre el enlace */
+}
+/*asesoria legal*/
+.directorio {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Tres columnas */
+  grid-template-rows: repeat(2, auto); /* Dos filas automáticas */
+  gap: 20px; /* Espacio entre los cuadros */
+  padding: 20px; /* Relleno alrededor del grid */
+  margin-top: 30px;
+}
+
+.cuadro {
+  border: 1px solid #ccc; /* Borde alrededor de cada cuadro */
+  border-radius: 8px; /* Bordes redondeados */
+  padding: 15px; /* Relleno interno */
+  text-align: center; /* Centrar texto */
+  background-color: #f9f9f9; /* Color de fondo */
+}
+
+/*denuncia anonima*/
+.containerD_A {
+  width: 100%;
+  margin: 0 auto; /* Centrar el contenedor */
+  margin-top: 20px;
+  background-color: #CCDCF0;
+}
+
+/* Estilo para la imagen */
+.full-width-image {
+  width: 100%; /* Imagen a ancho completo */
+  height: auto;
+  display: block;
+}
+
+.containerD_A .btn-iniciarA {
+  display: inline-block; /* Para que se comporte como un botón */
+  margin: 0 auto;
+  padding: 10px 20px; /* Espaciado interno del botón */
+  margin-top: 10px; /* Espacio superior */
+  background-color: #041E42; /* Color de fondo del botón */
+  color: #ffffff; /* Color del texto del botón */
+  border: none; /* Sin borde */
+  border-radius: 5px; /* Bordes redondeados del botón */
+  cursor: pointer; /* Cambiar cursor al pasar por encima */
+  font-size: 16px; /* Tamaño de fuente del botón */
+  transition: background-color 0.3s ease;
+  margin-left: 45%;
+}
+
+.containerD_A .btn-iniciarA:hover {
+  background-color: #0056b3; /* Color al pasar el mouse por encima */
+  color: #ffffff;
+}
+
+.aviso-privacidad{
+  margin-top: 15px; /* Espacio superior entre párrafos */
+  font-size: 16px; /* Tamaño de fuente más pequeño */
+  color: #041E42; /* Color gris oscuro para el texto */
+  text-decoration: underline;
+}
+.pBack{
+  background-color: #041E42;
+  color: #ffffff;
+  font-size: 12px;
+  padding: 5px 5px;
+}
+
+.h3A {
+  margin-top: 20px; /* Espacio superior antes del encabezado de requisitos */
+  text-align: center;
+  color: #041E42;
+  font-size: 22px;
+}
+
+.lista {
+  width: 30%;
+  margin: 0px auto;
+  text-align: center;
+}
+
+.liA {
+  display: block; /* Cada elemento ocupa toda la línea */
+  text-align: justify; /* Justificar el texto dentro del div */
+  margin-bottom: 5px; /* Espacio inferior entre elementos */
+}
+
+/*formulario dAnonima*/
+.containerDA {
+  max-width: 600px;
+  margin: auto;
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+
+h1.DA {
+  text-align: center;
+  color: #537898;
+}
+
+fieldset.DA {
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+legend.DA_ {
+  font-weight: bold;
+  color: #537898;
+}
+
+label.DAL {
+  display: block;
+  margin-top: 10px;
+  color: #041E42;
+}
+
+input.IDA,
+select.SEL,
+textarea.textarea {
+  width: 95%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+textarea.textarea {
+  resize: vertical; /* Permitir el cambio de tamaño vertical */
+}
+
+
+button.bt {
+  background-color: #041E42;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 10px; 
+}
+
+button.bt:hover {
+  background-color: #537898; 
+}
+
+.PDA {
+  margin-top: 10px;
+}
+
+/*victima delito*/
+.containerV {
+  display: flex; /* Usar flexbox para alinear contenido */
+  justify-content: space-between; /* Espacio entre los elementos */
+  max-width: 90%;
+  margin: auto;
+  background: #CCDCF0;
+  padding: 20px;
+  margin-top: 40px;
+  color:#041E42;
+}
+.containerV .h2vv{
+  color: #041E42;
+  margin-bottom: 40px;
+}
+.containerV .aviso-privacidad2{
+  text-align: justify;
+  width: 80%;
+  margin: auto;
+  margin-bottom: 30px;
+  color: #041E42;
+}
+.info {
+  margin-right: 10px; /* Espacio a la derecha del div de info */
+  width: 80%;
+  text-align: center;
+  margin: auto;
+}
+
+.aviso {
+  width: 80%;
+  margin: auto;
+  font-size: 20px;
+}
+.Vp{
+  font-size: 18px;
+  text-align: justify;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+.checkbox-containerV {
+  width: 80%;
+  margin: auto;
+  display: flex;
+}
+
+.btn-iniciarT {
+  background-color: #041E42; /* Color verde */
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 30px; /* Espacio superior para el botón */
+  font-size: 16px;
+}
+
+.btn-iniciarT:hover {
+  background-color: #537898; /* Color verde más oscuro al pasar el ratón */
+}
+
+.imagenes {
+  display: flex; /* Usar flexbox para alinear imágenes */
+  flex-direction: column; /* Colocar imágenes en columna */
+}
+
+.imagen {
+  width: 100%; /* Ajustar el tamaño de las imágenes */
+  height: auto; /* Mantener la proporción de la imagen */
+  margin-bottom: 10px; /* Espacio entre imágenes */
+}
+
+/*politicas*/
+.politicas {
+  max-width: 800px; /* Ancho máximo del contenedor */
+  margin: auto; /* Centrar el contenedor horizontalmente */
+  background: white; /* Fondo blanco para el contenedor */
+  padding: 20px; /* Espaciado interno */
+  border-radius: 8px; /* Bordes redondeados */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Sombra suave */
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+
+.pol {
+  color: #6c6e70; /* Color del encabezado principal */
+  text-align: center; /* Centrar el texto */
+}
+
+.pol3 {
+  color: #6c6e70; /* Color del subtítulo */
+  margin-top: 10px; /* Espacio superior */
+  text-align: justify; /* Centrar el texto */
+  width: 80%;
+  margin: auto;
+}
+
+.poli {
+  margin-top: 20px; /* Espacio superior para la lista ordenada */
+  padding-left: 20px; /* Espaciado a la izquierda para la lista */
+  text-align: justify;
+}
+
+.liP {
+  margin-left: 25px;
+  margin-right: 25px;
+  padding: 10px;
+  color: #6c6e70; /* Color del texto de la lista */
+  line-height: 1.6; /* Altura de línea para mejorar la legibilidad */
+  margin-bottom: 10px; /* Espacio inferior entre elementos de la lista */
+  width: 80%;
+  margin: auto;
+}
+
+/*maps*/
+.containerMap {
+  width: 80%; /* Ancho máximo del contenedor */
+  margin: auto;
+  background: white; /* Fondo blanco para el contenedor */
+  padding: 10px; /* Espaciado interno */
+  border-radius: 8px; /* Bordes redondeados */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Sombra suave */
+  margin-top: 40px;
+}
+
+.map {
+  color: #6c6e70; /* Color del encabezado principal */
+  text-align: center; /* Centrar el texto */
+}
+
+.pmap {
+  color: #6c6e70; /* Color del párrafo */
+  text-align: center; /* Centrar el texto */
+  margin-top: 10px; /* Espacio superior */
+}
+
+.ubicacion-img {
+  display: block; /* Cambiar a bloque para permitir el centrado */
+  margin: 20px auto; /* Centrar horizontalmente y agregar margen superior */
+  width: 80%; /* Ajustar la imagen al ancho del contenedor */
+  height: auto; /* Mantener la proporción de la imagen */
+}
+
+.info-containerMap {
+  display: flex; /* Usar flexbox para alinear los elementos */
+  justify-content: space-between; /* Espacio entre los elementos */
+  margin-top: 10px; /* Espacio superior para el contenedor de información */
+}
+
+.info-containerMap div {
+  flex: 1; /* Cada sección ocupa el mismo espacio */
+  padding: 10px; /* Espaciado interno en cada sección */
+  text-align: center;
+}
+
+.h4mp {
+  color: #6c6e70; /* Color del encabezado secundario */
+  margin-top: 0; /* Eliminar margen superior en h4 */
+}
+
+.mpp {
+  color: #6c6e70; /* Color del texto del párrafo en las secciones de información */
+  line-height: 1; /* Altura de línea para mejorar la legibilidad */
+}
+
+.footer {
+  background-color: #041E42; /* Color de fondo del footer */
+  padding: 10px; /* Espaciado interno */
+  text-align: center; /* Centrar texto */
+  color: #ffffff;
+  position: fixed; /* Fijar el footer en la parte inferior */
+  left: 0; /* Alinear a la izquierda */
+  bottom: 0; /* Alinear a la parte inferior */
+  width: 100%; /* Ancho completo */
+  z-index: 1000; /* Asegurarse de que esté por encima de otros contenidos */
+}
